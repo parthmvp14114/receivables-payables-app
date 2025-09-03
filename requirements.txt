@@ -1,0 +1,8 @@
+streamlit
+pandas
+matplotlib
+fpdf
+fpdf2
+openpyxl
+babel
+PyPDF2
